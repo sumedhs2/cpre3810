@@ -1,0 +1,150 @@
+couldn't open "transcript": permission denied
+# Reading pref.tcl
+# //  Questa Sim-64
+# //  Version 2025.1_2 win64 Apr  7 2025
+# //
+# // Unpublished work. Copyright 2025 Siemens
+# //
+# // This material contains trade secrets or otherwise confidential information
+# // owned by Siemens Industry Software Inc. or its affiliates (collectively,
+# // "SISW"), or its licensors. Access to and use of this information is strictly
+# // limited as set forth in the Customer's applicable agreements with SISW.
+# //
+# // This material may not be copied, distributed, or otherwise disclosed outside
+# // of the Customer's facilities without the express written permission of SISW,
+# // and may not be used in any way not expressly authorized by SISW.
+# //
+# Loading project lab1
+# Compile of Adder.vhd was successful.
+# Compile of andg2.vhd was successful.
+# Compile of invg.vhd was successful.
+# Compile of Multiplier.vhd was successful.
+# Compile of mux2t1_N.vhd was successful.
+# Compile of org2.vhd was successful.
+# Compile of Reg.vhd was successful.
+# Compile of RegLd.vhd was successful.
+# Compile of tb_TPU_MV_Element.vhd was successful with warnings.
+# Compile of xorg2.vhd was successful.
+# 10 compiles, 0 failed with no errors.
+cd X:/CPRE381/Lab1
+# reading C:/questasim64_2025.1_2/win64/../modelsim.ini
+project open X:/CPRE381/Lab1/lab1
+# Loading project lab1
+# Compile of TPU_MV_Element.vhd failed with 1 errors.
+# Compile of TPU_MV_Element.vhd failed with 1 errors.
+# Compile of TPU_MV_Element.vhd failed with 1 errors.
+# Compile of TPU_MV_Element.vhd was successful.
+# Compile of Adder.vhd was successful.
+# Compile of andg2.vhd was successful.
+# Compile of invg.vhd was successful.
+# Compile of Multiplier.vhd was successful.
+# Compile of mux2t1_N.vhd was successful.
+# Compile of org2.vhd was successful.
+# Compile of Reg.vhd was successful.
+# Compile of RegLd.vhd was successful.
+# Compile of tb_TPU_MV_Element.vhd was successful with warnings.
+# Compile of xorg2.vhd was successful.
+# Compile of TPU_MV_Element.vhd was successful.
+# 11 compiles, 0 failed with no errors.
+vcom -2008 -work work *.vhd
+# QuestaSim-64 vcom 2025.1_2 Compiler 2025.04 Apr  7 2025
+# Start time: 18:11:45 on Aug 27,2025
+# vcom -reportprogress 300 -2008 -work work Adder.vhd Multiplier.vhd Reg.vhd RegLd.vhd TPU_MV_Element.vhd andg2.vhd invg.vhd mux2t1_N.vhd org2.vhd tb_TPU_MV_Element.vhd xorg2.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Loading package NUMERIC_STD
+# -- Compiling entity Adder
+# -- Compiling architecture behavior of Adder
+# -- Compiling entity Multiplier
+# -- Compiling architecture behavior of Multiplier
+# -- Compiling entity Reg
+# -- Compiling architecture behavior of Reg
+# -- Compiling entity RegLd
+# -- Compiling architecture behavior of RegLd
+# -- Compiling entity TPU_MV_Element
+# -- Compiling architecture structure of TPU_MV_Element
+# -- Compiling entity andg2
+# -- Compiling architecture dataflow of andg2
+# -- Compiling entity invg
+# -- Compiling architecture dataflow of invg
+# -- Compiling entity mux2t1_N
+# -- Compiling architecture structural of mux2t1_N
+# -- Compiling entity org2
+# -- Compiling architecture dataflow of org2
+# -- Loading package std_logic_textio
+# -- Loading package ENV
+# -- Compiling entity tb_TPU_MV_Element
+# -- Compiling architecture mixed of tb_TPU_MV_Element
+# -- Compiling entity xorg2
+# -- Compiling architecture dataflow of xorg2
+# End time: 18:11:45 on Aug 27,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+vsim -voptargs=+acc tb_tpu_mv_element
+# vsim -voptargs="+acc" tb_tpu_mv_element 
+# Start time: 18:12:13 on Aug 27,2025
+# ** Note: (vsim-3812) Design is being optimized...
+# ** Warning: (vopt-10587) Some optimizations are turned off because the +acc switch is in effect. This will cause your simulation to run slowly. Please use -access/-debug to maintain needed visibility. The +acc switch would be deprecated in a future release.
+# ** Error: TPU_MV_Element.vhd(114): (vopt-1134) Incompatible modes for port "oC" in component "Multiplier" when binding to entity "Multiplier".
+# Optimization failed
+# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=1, Warnings=1.
+# Error loading design
+# End time: 18:12:18 on Aug 27,2025, Elapsed time: 0:00:05
+# Errors: 1, Warnings: 12
+# Compile of TPU_MV_Element.vhd was successful.
+vcom -2008 -work work *.vhd
+# QuestaSim-64 vcom 2025.1_2 Compiler 2025.04 Apr  7 2025
+# Start time: 18:13:44 on Aug 27,2025
+# vcom -reportprogress 300 -2008 -work work Adder.vhd Multiplier.vhd Reg.vhd RegLd.vhd TPU_MV_Element.vhd andg2.vhd invg.vhd mux2t1_N.vhd org2.vhd tb_TPU_MV_Element.vhd xorg2.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Loading package NUMERIC_STD
+# -- Compiling entity Adder
+# -- Compiling architecture behavior of Adder
+# -- Compiling entity Multiplier
+# -- Compiling architecture behavior of Multiplier
+# -- Compiling entity Reg
+# -- Compiling architecture behavior of Reg
+# -- Compiling entity RegLd
+# -- Compiling architecture behavior of RegLd
+# -- Compiling entity TPU_MV_Element
+# -- Compiling architecture structure of TPU_MV_Element
+# -- Compiling entity andg2
+# -- Compiling architecture dataflow of andg2
+# -- Compiling entity invg
+# -- Compiling architecture dataflow of invg
+# -- Compiling entity mux2t1_N
+# -- Compiling architecture structural of mux2t1_N
+# -- Compiling entity org2
+# -- Compiling architecture dataflow of org2
+# -- Loading package std_logic_textio
+# -- Loading package ENV
+# -- Compiling entity tb_TPU_MV_Element
+# -- Compiling architecture mixed of tb_TPU_MV_Element
+# -- Compiling entity xorg2
+# -- Compiling architecture dataflow of xorg2
+# End time: 18:13:45 on Aug 27,2025, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+vsim -voptargs=+acc tb_tpu_mv_element
+# vsim -voptargs="+acc" tb_tpu_mv_element 
+# Start time: 18:13:47 on Aug 27,2025
+# ** Note: (vsim-3812) Design is being optimized...
+# ** Warning: (vopt-10587) Some optimizations are turned off because the +acc switch is in effect. This will cause your simulation to run slowly. Please use -access/-debug to maintain needed visibility. The +acc switch would be deprecated in a future release.
+# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=0, Warnings=1.
+# Loading std.standard
+# Loading std.textio(body)
+# Loading ieee.std_logic_1164(body)
+# Loading ieee.std_logic_textio(body)
+# Loading std.env(body)
+# Loading work.tb_tpu_mv_element(mixed)#1
+# Loading ieee.numeric_std(body)
+# Loading work.tpu_mv_element(structure)#1
+# Loading work.regld(behavior)#1
+# Loading work.reg(behavior)#1
+# Loading work.multiplier(behavior)#1
+# Loading work.adder(behavior)#1
+add wave sim:/tb_tpu_mv_element/*
+run 500
+do tb_TPU_MV_Element.do
+
