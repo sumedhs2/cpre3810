@@ -1,10 +1,11 @@
-# CPRE 3810 · Computer Organization
+# CPRE 3810: A pipelined RISC-V processor in VHDL
 
-Selected VHDL coursework on digital datapaths and processor organization. The `lab1/` and `lab2/` folders cover individual building blocks and testbenches. The `processor/` folder groups the RISC-V datapath project by part.
+Project 2 builds on the single-cycle datapath from earlier labs. The pipelined processor was the main project in my Iowa State computer organization coursework. The source includes separate top-level configurations for the hardware and software submissions.
 
-The original project used the course simulation environment. This snapshot contains HDL, testbenches, and available assembly sources.
+## Where to start
 
-## Canvas submissions
+- [Project 2](processor/Part2/) contains the datapath and control logic, testbenches, and assembly programs used to exercise the processor.
+- [Project 1](processor/Part1/) is the earlier datapath. [Lab 2](lab2/) shows how the ALU, register file, and memory were brought together.
+- [Lab 1](lab1/) contains smaller logic blocks and a multiply-accumulate element. The [assembly exercises](canvas/assembly-and-c/) cover additional instruction-level work.
 
-The [Canvas folder](canvas/) contains assembly exercises and an alternate Lab 1 submission. [Project 2](processor/Part2/) comes from the course toolflow and includes the pipelined RISC-V processor, both top-level variants, testbenches, and assembly tests.
-
+For simulation, follow the [Project 2 notes](processor/Part2/README.md) and select one processor wrapper. The testbenches are set up for the original course toolflow.

@@ -1,14 +1,5 @@
-# src directory
+# Processor RTL
 
-### Description
+[RISCV_types.vhd](RISCV_types.vhd) defines the shared VHDL types. The [TopLevel directory](TopLevel/) contains the processor wrappers, fetch and control logic, pipeline registers, ALU, register file, and memory.
 
-This directory should contain all source code needed to build and run your
-processor. You may use subdirectories as you see fit, however, be aware that
-compile order is not guarenteed. The file RISCV\_types.vhd will be compiled
-1st, so it is encouraged that all students declare any additional types they
-may want (ie. register file array, record types for Pipeline registers,
-constants, etc.) in this file.
-
-A top level file, TopLevel/RISCV\_processor is included. Please be mindful
-of signals in this processor that are required for the toolflow.
-
+Choose one of the [submission wrappers](../README.md) before compiling the testbench. The wrappers select the appropriate processor configuration while sharing the component implementations.
